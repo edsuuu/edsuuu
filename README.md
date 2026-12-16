@@ -46,9 +46,9 @@
 ### ~/recent-projects
 
 <!-- recent:start -->
-<a href="https://github.com/edsuuu/front-end-design-system"><img src=".github/readme/recent-1.svg" width="49%" alt="front-end-design-system: Processo para IA fazer design previsível: design system em HTML vivo extraído de referências"></a>
-<a href="https://github.com/edsuuu/OpenBuds"><img src=".github/readme/recent-2.svg" width="49%" alt="OpenBuds: AirPods Pro 3 na bandeja do Windows: bateria, conexão, modo de chamada e sons de fundo. Sem vínculo com a Apple."></a>
-<a href="https://github.com/edsuuu/magoagent"><img src=".github/readme/recent-3.svg" width="49%" alt="magoagent: Infinite canvas to orchestrate AI agents: Claude Code, Codex and any CLI in terminals and chats, with a built-in MCP server. Native, written in Rust."></a>
+<a href="https://github.com/edsuuu/magoagent"><img src=".github/readme/recent-1.svg" width="49%" alt="magoagent: Infinite canvas to orchestrate AI agents: Claude Code, Codex and any CLI in terminals and chats, with a built-in MCP server. Native, written in Rust."></a>
+<a href="https://github.com/edsuuu/front-end-design-system"><img src=".github/readme/recent-2.svg" width="49%" alt="front-end-design-system: Processo para IA fazer design previsível: design system em HTML vivo extraído de referências"></a>
+<a href="https://github.com/edsuuu/OpenBuds"><img src=".github/readme/recent-3.svg" width="49%" alt="OpenBuds: AirPods Pro 3 na bandeja do Windows: bateria, conexão, modo de chamada e sons de fundo. Sem vínculo com a Apple."></a>
 <a href="https://github.com/edsuuu/rustwire"><img src=".github/readme/recent-4.svg" width="49%" alt="rustwire: Componentes reativos renderizados no servidor em Rust, com templates .rw e cliente em WASM"></a>
 <a href="https://github.com/edsuuu/Wallget"><img src=".github/readme/recent-5.svg" width="49%" alt="Wallget: Papel de parede animado com widgets e tema preto sob medida para o Windows 11"></a>
 <a href="https://github.com/edsuuu/OpenHeadphones"><img src=".github/readme/recent-6.svg" width="49%" alt="OpenHeadphones: OpenHeadphones: open source app for JBL headphones on Windows, macOS and Linux. Battery, noise cancelling (ANC), equalizer, gestures and settings from the tray. Not an official JBL app. | App de código aberto para fones JBL no PC."></a>
