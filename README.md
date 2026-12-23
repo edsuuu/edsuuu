@@ -46,12 +46,12 @@
 ### ~/recent-projects
 
 <!-- recent:start -->
-<a href="https://github.com/edsuuu/debug-rust"><img src=".github/readme/recent-1.svg" width="49%" alt="debug-rust: Cinco programas quebrados para aprender a depurar Rust com LLDB, GDB e VS Code"></a>
-<a href="https://github.com/edsuuu/mapa-do-rust"><img src=".github/readme/recent-2.svg" width="49%" alt="mapa-do-rust: Crie seu primeiro projeto em Rust e saiba onde fica cada pasta, arquivo e comando"></a>
-<a href="https://github.com/edsuuu/magoagent"><img src=".github/readme/recent-3.svg" width="49%" alt="magoagent: Infinite canvas to orchestrate AI agents: Claude Code, Codex and any CLI in terminals and chats, with a built-in MCP server. Native, written in Rust."></a>
-<a href="https://github.com/edsuuu/front-end-design-system"><img src=".github/readme/recent-4.svg" width="49%" alt="front-end-design-system: Processo para IA fazer design previsível: design system em HTML vivo extraído de referências"></a>
-<a href="https://github.com/edsuuu/OpenBuds"><img src=".github/readme/recent-5.svg" width="49%" alt="OpenBuds: AirPods Pro 3 na bandeja do Windows: bateria, conexão, modo de chamada e sons de fundo. Sem vínculo com a Apple."></a>
-<a href="https://github.com/edsuuu/rustwire"><img src=".github/readme/recent-6.svg" width="49%" alt="rustwire: Componentes reativos renderizados no servidor em Rust, com templates .rw e cliente em WASM"></a>
+<a href="https://github.com/edsuuu/borda"><img src=".github/readme/recent-1.svg" width="49%" alt="borda: CDN em um binário Go: cache HTTP conforme a RFC 9111, purge por URL, tag e prefixo, e cluster com TLS mútuo, no seu servidor."></a>
+<a href="https://github.com/edsuuu/festa"><img src=".github/readme/recent-2.svg" width="49%" alt="festa: Sistema para salão de festas e buffet: calendário sem data vendida duas vezes, orçamento, contrato, parcelas e tarefas. Laravel + Livewire + SQLite."></a>
+<a href="https://github.com/edsuuu/locadora"><img src=".github/readme/recent-3.svg" width="49%" alt="locadora: Controle de locadora de veículos pequena, da reserva à devolução: agenda sem sobreposição, vistoria com fotos, contrato e multas. Laravel + Livewire + SQLite."></a>
+<a href="https://github.com/edsuuu/repo-atlas"><img src=".github/readme/recent-4.svg" width="49%" alt="repo-atlas: Mapa 3D navegável de um repositório Git, em um único arquivo HTML"></a>
+<a href="https://github.com/edsuuu/mapa-do-rust"><img src=".github/readme/recent-5.svg" width="49%" alt="mapa-do-rust: Crie seu primeiro projeto em Rust e saiba onde fica cada pasta, arquivo e comando"></a>
+<a href="https://github.com/edsuuu/debug-rust"><img src=".github/readme/recent-6.svg" width="49%" alt="debug-rust: Cinco programas quebrados para aprender a depurar Rust com LLDB, GDB e VS Code"></a>
 <!-- recent:end -->
 
 <img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=00a4ef&height=120&section=footer" alt="ondas"/>
