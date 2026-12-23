@@ -46,12 +46,12 @@
 ### ~/recent-projects
 
 <!-- recent:start -->
-<a href="https://github.com/edsuuu/borda"><img src=".github/readme/recent-1.svg" width="49%" alt="borda: CDN em um binário Go: cache HTTP conforme a RFC 9111, purge por URL, tag e prefixo, e cluster com TLS mútuo, no seu servidor."></a>
-<a href="https://github.com/edsuuu/festa"><img src=".github/readme/recent-2.svg" width="49%" alt="festa: Sistema para salão de festas e buffet: calendário sem data vendida duas vezes, orçamento, contrato, parcelas e tarefas. Laravel + Livewire + SQLite."></a>
-<a href="https://github.com/edsuuu/locadora"><img src=".github/readme/recent-3.svg" width="49%" alt="locadora: Controle de locadora de veículos pequena, da reserva à devolução: agenda sem sobreposição, vistoria com fotos, contrato e multas. Laravel + Livewire + SQLite."></a>
-<a href="https://github.com/edsuuu/repo-atlas"><img src=".github/readme/recent-4.svg" width="49%" alt="repo-atlas: Mapa 3D navegável de um repositório Git, em um único arquivo HTML"></a>
-<a href="https://github.com/edsuuu/mapa-do-rust"><img src=".github/readme/recent-5.svg" width="49%" alt="mapa-do-rust: Crie seu primeiro projeto em Rust e saiba onde fica cada pasta, arquivo e comando"></a>
-<a href="https://github.com/edsuuu/debug-rust"><img src=".github/readme/recent-6.svg" width="49%" alt="debug-rust: Cinco programas quebrados para aprender a depurar Rust com LLDB, GDB e VS Code"></a>
+<a href="https://github.com/edsuuu/hydra-landing-page"><img src=".github/readme/recent-1.svg" width="49%" alt="hydra-landing-page: static landing page "></a>
+<a href="https://github.com/edsuuu/hallday"><img src=".github/readme/recent-2.svg" width="49%" alt="hallday: hallday: sistema para salão de festas e buffet, com calendário sem data vendida duas vezes, orçamento, contrato, parcelas e tarefas. Laravel + Livewire + SQLite."></a>
+<a href="https://github.com/edsuuu/requisita"><img src=".github/readme/recent-3.svg" width="49%" alt="requisita: Cliente de API para desktop e terminal: coleções em YAML no seu Git, testes, mock e importação do Postman e do Insomnia"></a>
+<a href="https://github.com/edsuuu/blobyard"><img src=".github/readme/recent-4.svg" width="49%" alt="blobyard: Armazenamento compatível com S3 para um servidor só: um binário em Go, um disco, com console web, versionamento e verificação de cada bloco lido."></a>
+<a href="https://github.com/edsuuu/solobin"><img src=".github/readme/recent-5.svg" width="49%" alt="solobin: Runtime de PHP em Rust: rotas no estilo do Laravel, parallel() em threads e a aplicação em um executável único"></a>
+<a href="https://github.com/edsuuu/pagebase"><img src=".github/readme/recent-6.svg" width="49%" alt="pagebase: Banco relacional em Rust para ler do disco ao SQL: B+tree, WAL e transações, com prompt próprio e servidor para o psql. Testado com queda em cada ponto de escrita."></a>
 <!-- recent:end -->
 
 <img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=00a4ef&height=120&section=footer" alt="ondas"/>
