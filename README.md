@@ -46,12 +46,12 @@
 ### ~/recent-projects
 
 <!-- recent:start -->
-<a href="https://github.com/edsuuu/solobin"><img src=".github/readme/recent-1.svg" width="49%" alt="solobin: Runtime de PHP em Rust: rotas no estilo do Laravel, parallel() em threads e a aplicação em um executável único"></a>
-<a href="https://github.com/edsuuu/filehaul"><img src=".github/readme/recent-2.svg" width="49%" alt="filehaul: Envia arquivo grande de uma máquina para outra pelo terminal: TLS 1.3, cada bloco conferido e retomada de onde parou."></a>
-<a href="https://github.com/edsuuu/edgeling"><img src=".github/readme/recent-3.svg" width="49%" alt="edgeling: CDN em um binário Go: cache HTTP conforme a RFC 9111, purge por URL, tag e prefixo, e cluster com TLS mútuo, no seu servidor."></a>
-<a href="https://github.com/edsuuu/stepinto"><img src=".github/readme/recent-4.svg" width="49%" alt="stepinto: Entre na função e ache o bug: cinco programas quebrados para aprender a depurar Rust com LLDB, GDB e VS Code"></a>
-<a href="https://github.com/edsuuu/repostroll"><img src=".github/readme/recent-5.svg" width="49%" alt="repostroll: Passeie por um repositório Git em um mapa 3D navegável, em um único arquivo HTML"></a>
-<a href="https://github.com/edsuuu/sendbench"><img src=".github/readme/recent-6.svg" width="49%" alt="sendbench: Cliente de API para desktop e terminal: coleções em YAML no seu Git, testes, mock e importação do Postman e do Insomnia"></a>
+<a href="https://github.com/edsuuu/hourpeg"><img src=".github/readme/recent-1.svg" width="49%" alt="hourpeg: Página de horário marcado para salão, estúdio, clínica e oficina, sem dois clientes no mesmo horário. Laravel 13 e Livewire 4."></a>
+<a href="https://github.com/edsuuu/hallday"><img src=".github/readme/recent-2.svg" width="49%" alt="hallday: hallday: sistema para salão de festas e buffet, com calendário sem data vendida duas vezes, orçamento, contrato, parcelas e tarefas. Laravel + Livewire + SQLite."></a>
+<a href="https://github.com/edsuuu/pagebase"><img src=".github/readme/recent-3.svg" width="49%" alt="pagebase: Banco relacional em Rust para ler do disco ao SQL: B+tree, WAL e transações, com prompt próprio e servidor para o psql. Testado com queda em cada ponto de escrita."></a>
+<a href="https://github.com/edsuuu/banking"><img src=".github/readme/recent-4.svg" width="49%" alt="banking: Blade, PHP, Other"></a>
+<a href="https://github.com/edsuuu/solobin"><img src=".github/readme/recent-5.svg" width="49%" alt="solobin: Runtime de PHP em Rust: rotas no estilo do Laravel, parallel() em threads e a aplicação em um executável único"></a>
+<a href="https://github.com/edsuuu/filehaul"><img src=".github/readme/recent-6.svg" width="49%" alt="filehaul: Envia arquivo grande de uma máquina para outra pelo terminal: TLS 1.3, cada bloco conferido e retomada de onde parou."></a>
 <!-- recent:end -->
 
 <img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=00a4ef&height=120&section=footer" alt="ondas"/>
