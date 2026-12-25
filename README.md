@@ -46,12 +46,12 @@
 ### ~/recent-projects
 
 <!-- recent:start -->
-<a href="https://github.com/edsuuu/fleetdue"><img src=".github/readme/recent-1.svg" width="49%" alt="fleetdue: Controle de locadora de veículos pequena, da reserva à devolução: linha do tempo da frota, agenda sem sobreposição, vistoria com fotos, contrato e multas. Laravel + Livewire + SQLite."></a>
-<a href="https://github.com/edsuuu/edgeling"><img src=".github/readme/recent-2.svg" width="49%" alt="edgeling: CDN em um binário Go: cache HTTP conforme a RFC 9111, purge por URL, tag e prefixo, e cluster com TLS mútuo, no seu servidor."></a>
+<a href="https://github.com/edsuuu/rewindeck"><img src=".github/readme/recent-1.svg" width="49%" alt="rewindeck: Gravador de tela para Windows em Rust, com replay de até 30 minutos"></a>
+<a href="https://github.com/edsuuu/sendbench"><img src=".github/readme/recent-2.svg" width="49%" alt="sendbench: Cliente de API para desktop e terminal: coleções em YAML no seu Git, testes, mock e importação do Postman e do Insomnia"></a>
 <a href="https://github.com/edsuuu/hallday"><img src=".github/readme/recent-3.svg" width="49%" alt="hallday: hallday: sistema para salão de festas e buffet, com calendário sem data vendida duas vezes, orçamento, contrato, parcelas e tarefas. Laravel + Livewire + SQLite."></a>
-<a href="https://github.com/edsuuu/hydra-landing-page"><img src=".github/readme/recent-4.svg" width="49%" alt="hydra-landing-page: static landing page "></a>
-<a href="https://github.com/edsuuu/blobyard"><img src=".github/readme/recent-5.svg" width="49%" alt="blobyard: Armazenamento compatível com S3 para um servidor só: um binário em Go, um disco, com console web, versionamento e verificação de cada bloco lido."></a>
-<a href="https://github.com/edsuuu/sendbench"><img src=".github/readme/recent-6.svg" width="49%" alt="sendbench: Cliente de API para desktop e terminal: coleções em YAML no seu Git, testes, mock e importação do Postman e do Insomnia"></a>
+<a href="https://github.com/edsuuu/fleetdue"><img src=".github/readme/recent-4.svg" width="49%" alt="fleetdue: Controle de locadora de veículos pequena, da reserva à devolução: linha do tempo da frota, agenda sem sobreposição, vistoria com fotos, contrato e multas. Laravel + Livewire + SQLite."></a>
+<a href="https://github.com/edsuuu/edgeling"><img src=".github/readme/recent-5.svg" width="49%" alt="edgeling: CDN em um binário Go: cache HTTP conforme a RFC 9111, purge por URL, tag e prefixo, e cluster com TLS mútuo, no seu servidor."></a>
+<a href="https://github.com/edsuuu/hydra-landing-page"><img src=".github/readme/recent-6.svg" width="49%" alt="hydra-landing-page: static landing page "></a>
 <!-- recent:end -->
 
 <img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=00a4ef&height=120&section=footer" alt="ondas"/>
