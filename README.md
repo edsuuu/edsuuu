@@ -46,12 +46,12 @@
 ### ~/recent-projects
 
 <!-- recent:start -->
-<a href="https://github.com/edsuuu/spotify-jetbrains-plugin"><img src=".github/readme/recent-1.svg" width="49%" alt="spotify-jetbrains-plugin: Spotify Player — plugin universal para IDEs JetBrains (tool window, controles, fila, favoritos, barra de status)"></a>
-<a href="https://github.com/edsuuu/Linux-Devlopment"><img src=".github/readme/recent-2.svg" width="49%" alt="Linux-Devlopment: Configuração de maquina local e servidor"></a>
+<a href="https://github.com/edsuuu/rentclause"><img src=".github/readme/recent-1.svg" width="49%" alt="rentclause: Aluguel de imóveis em Laravel: contrato, cobrança, área do locador e do locatário"></a>
+<a href="https://github.com/edsuuu/deskgrip"><img src=".github/readme/recent-2.svg" width="49%" alt="deskgrip: Servidor MCP em Rust para uma IA ver e operar o desktop no macOS, Windows e Linux"></a>
 <a href="https://github.com/edsuuu/retro-friends"><img src=".github/readme/recent-3.svg" width="49%" alt="retro-friends: PHP, Blade, CSS, Other"></a>
-<a href="https://github.com/edsuuu/hourpeg"><img src=".github/readme/recent-4.svg" width="49%" alt="hourpeg: Página de horário marcado para salão, estúdio, clínica e oficina, sem dois clientes no mesmo horário. Laravel 13 e Livewire 4."></a>
-<a href="https://github.com/edsuuu/metas"><img src=".github/readme/recent-5.svg" width="49%" alt="metas: Blade, PHP, Other"></a>
-<a href="https://github.com/edsuuu/api-agendamento"><img src=".github/readme/recent-6.svg" width="49%" alt="api-agendamento: TypeScript, JavaScript"></a>
+<a href="https://github.com/edsuuu/fleetdue"><img src=".github/readme/recent-4.svg" width="49%" alt="fleetdue: Controle de locadora de veículos pequena, da reserva à devolução: linha do tempo da frota, agenda sem sobreposição, vistoria com fotos, contrato e multas. Laravel + Livewire + SQLite."></a>
+<a href="https://github.com/edsuuu/paydrill"><img src=".github/readme/recent-5.svg" width="49%" alt="paydrill: Simulador local de Pix, cartão e webhooks para testar pagamentos"></a>
+<a href="https://github.com/edsuuu/fetchrush"><img src=".github/readme/recent-6.svg" width="49%" alt="fetchrush: Gerenciador de downloads em Rust, com janela, linha de comando e extensão de navegador"></a>
 <!-- recent:end -->
 
 <img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=00a4ef&height=120&section=footer" alt="ondas"/>
