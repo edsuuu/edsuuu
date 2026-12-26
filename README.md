@@ -46,12 +46,12 @@
 ### ~/recent-projects
 
 <!-- recent:start -->
-<a href="https://github.com/edsuuu/hourpeg"><img src=".github/readme/recent-1.svg" width="49%" alt="hourpeg: Página de horário marcado para salão, estúdio, clínica e oficina, sem dois clientes no mesmo horário. Laravel 13 e Livewire 4."></a>
-<a href="https://github.com/edsuuu/hallday"><img src=".github/readme/recent-2.svg" width="49%" alt="hallday: hallday: sistema para salão de festas e buffet, com calendário sem data vendida duas vezes, orçamento, contrato, parcelas e tarefas. Laravel + Livewire + SQLite."></a>
-<a href="https://github.com/edsuuu/pagebase"><img src=".github/readme/recent-3.svg" width="49%" alt="pagebase: Banco relacional em Rust para ler do disco ao SQL: B+tree, WAL e transações, com prompt próprio e servidor para o psql. Testado com queda em cada ponto de escrita."></a>
-<a href="https://github.com/edsuuu/banking"><img src=".github/readme/recent-4.svg" width="49%" alt="banking: Blade, PHP, Other"></a>
-<a href="https://github.com/edsuuu/solobin"><img src=".github/readme/recent-5.svg" width="49%" alt="solobin: Runtime de PHP em Rust: rotas no estilo do Laravel, parallel() em threads e a aplicação em um executável único"></a>
-<a href="https://github.com/edsuuu/filehaul"><img src=".github/readme/recent-6.svg" width="49%" alt="filehaul: Envia arquivo grande de uma máquina para outra pelo terminal: TLS 1.3, cada bloco conferido e retomada de onde parou."></a>
+<a href="https://github.com/edsuuu/spotify-jetbrains-plugin"><img src=".github/readme/recent-1.svg" width="49%" alt="spotify-jetbrains-plugin: Spotify Player — plugin universal para IDEs JetBrains (tool window, controles, fila, favoritos, barra de status)"></a>
+<a href="https://github.com/edsuuu/Linux-Devlopment"><img src=".github/readme/recent-2.svg" width="49%" alt="Linux-Devlopment: Configuração de maquina local e servidor"></a>
+<a href="https://github.com/edsuuu/retro-friends"><img src=".github/readme/recent-3.svg" width="49%" alt="retro-friends: PHP, Blade, CSS, Other"></a>
+<a href="https://github.com/edsuuu/hourpeg"><img src=".github/readme/recent-4.svg" width="49%" alt="hourpeg: Página de horário marcado para salão, estúdio, clínica e oficina, sem dois clientes no mesmo horário. Laravel 13 e Livewire 4."></a>
+<a href="https://github.com/edsuuu/metas"><img src=".github/readme/recent-5.svg" width="49%" alt="metas: Blade, PHP, Other"></a>
+<a href="https://github.com/edsuuu/api-agendamento"><img src=".github/readme/recent-6.svg" width="49%" alt="api-agendamento: TypeScript, JavaScript"></a>
 <!-- recent:end -->
 
 <img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=00a4ef&height=120&section=footer" alt="ondas"/>
