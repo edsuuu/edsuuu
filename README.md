@@ -48,8 +48,8 @@
 <!-- recent:start -->
 <a href="https://github.com/edsuuu/banking"><img src=".github/readme/recent-1.svg" width="49%" alt="banking: PHP, Blade, TypeScript, Other"></a>
 <a href="https://github.com/edsuuu/fetchrush"><img src=".github/readme/recent-2.svg" width="49%" alt="fetchrush: Gerenciador de downloads em Rust, com janela, linha de comando e extensão de navegador"></a>
-<a href="https://github.com/edsuuu/se7eplay"><img src=".github/readme/recent-3.svg" width="49%" alt="se7eplay: Servidor FullPvP de Minecraft para as versões atuais, do 1.8 à mais nova, com o PvP clássico sem cooldown. Plugin Paper e loja VIP em Laravel."></a>
-<a href="https://github.com/edsuuu/retro-friends"><img src=".github/readme/recent-4.svg" width="49%" alt="retro-friends: PHP, Blade, TypeScript, Other"></a>
+<a href="https://github.com/edsuuu/retro-friends"><img src=".github/readme/recent-3.svg" width="49%" alt="retro-friends: PHP, Blade, TypeScript, Other"></a>
+<a href="https://github.com/edsuuu/se7eplay"><img src=".github/readme/recent-4.svg" width="49%" alt="se7eplay: Servidor FullPvP de Minecraft para as versões atuais, do 1.8 à mais nova, com o PvP clássico sem cooldown. Plugin Paper e loja VIP em Laravel."></a>
 <a href="https://github.com/edsuuu/AccontsValorant"><img src=".github/readme/recent-5.svg" width="49%" alt="AccontsValorant: TypeScript, JavaScript, HTML, CSS"></a>
 <a href="https://github.com/edsuuu/api_contas_valorant"><img src=".github/readme/recent-6.svg" width="49%" alt="api_contas_valorant: TypeScript, JavaScript"></a>
 <!-- recent:end -->
